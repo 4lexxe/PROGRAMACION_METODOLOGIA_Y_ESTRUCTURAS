@@ -1,0 +1,24 @@
+{
+  "number": 1,
+  "title": "Develop",
+  "state": "closed",
+  "body": null,
+  "created_at": "2024-11-23T04:55:29Z",
+  "updated_at": "2024-11-23T05:02:28Z",
+  "closed_at": "2024-11-23T05:02:28Z",
+  "merged_at": "2024-11-23T05:02:28Z",
+  "merge_commit_sha": "5b11f6b655765dc683b550451977b99d6dee05f5",
+  "author": "4lexxe",
+  "base": {
+    "ref": "main",
+    "sha": "d29996e866361b93e52bc9c22bb7f2da9de25336"
+  },
+  "head": {
+    "ref": "develop",
+    "sha": "a1d42e25f77ab123b279e6cf5ca971027fe2ee5c"
+  },
+  "merged_by": "4lexxe",
+  "conversation": [],
+  "reviews": [],
+  "review_comments": []
+}

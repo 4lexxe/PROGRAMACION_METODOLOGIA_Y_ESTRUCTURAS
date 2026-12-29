@@ -1,0 +1,24 @@
+{
+  "number": 2,
+  "title": "Feature acercade",
+  "state": "closed",
+  "body": null,
+  "created_at": "2024-11-23T04:58:21Z",
+  "updated_at": "2024-11-23T04:58:30Z",
+  "closed_at": "2024-11-23T04:58:30Z",
+  "merged_at": "2024-11-23T04:58:30Z",
+  "merge_commit_sha": "2e0d04ccd3912fcef4bc316bd2aad896eb52d2f7",
+  "author": "4lexxe",
+  "base": {
+    "ref": "main",
+    "sha": "d29996e866361b93e52bc9c22bb7f2da9de25336"
+  },
+  "head": {
+    "ref": "feature_acercade",
+    "sha": "33ce6fe058a4ffc769397fcb1dd3265d23cd88b0"
+  },
+  "merged_by": "4lexxe",
+  "conversation": [],
+  "reviews": [],
+  "review_comments": []
+}
